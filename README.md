@@ -1,7 +1,7 @@
 ## Hi, I'm Subham 👋
 
 🎯 Aspiring Data Analyst with a strong foundation in ITSM, Change Management, and ServiceNow  
-📊 Hands-on experience with Power BI, Power Automate, SQL, and Excel  
+📊 Hands-on experience delivering insights using Power BI, Power Automate, SQL, and Excel
 🐍 Currently improving Python skills for data analysis & automation  
 ☁️ Exploring Databricks and modern data platforms  
 🔁 Learning by building real-world, practical projects  
@@ -21,4 +21,5 @@
 - Automation experiments
 - Real-world mini apps & ideas
 
+📬 Open to collaboration, learning, and data-focused opportunities
 📍 Based in India | Open to Data / BI / Analytics roles
