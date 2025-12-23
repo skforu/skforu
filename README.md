@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Subham 👋
 
-<!--
-**skforu/skforu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Analyst with a strong foundation in ITSM, Change Management, and ServiceNow  
+📊 Hands-on experience with Power BI, Power Automate, SQL, and Excel  
+🐍 Currently improving Python skills for data analysis & automation  
+☁️ Exploring Databricks and modern data platforms  
+🔁 Learning by building real-world, practical projects  
 
-Here are some ideas to get you started:
+### 🔧 Tools & Technologies
+- Power BI (DAX, Data Modeling, Dashboards)
+- SQL (MySQL, Advanced Queries – in progress)
+- Python (Data analysis & automation – learning)
+- ServiceNow (ITSM, Performance Analytics, Change Enablement)
+- Power Automate
+- Excel (Advanced formulas, data handling)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 What you'll find here
+- Power BI dashboard projects
+- SQL practice & analytics queries
+- Python learning projects
+- Automation experiments
+- Real-world mini apps & ideas
+
+📍 Based in India | Open to Data / BI / Analytics roles
